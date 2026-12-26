@@ -20,6 +20,6 @@ jobs:
 
       - name: Upload Py files to S3 prodpy folder
         run: |
-          aws s3 sync . s3://zeyonew49/pyfiles \
+          aws s3 sync . s3://zeyo4912/ \
             --exclude "*" \
             --include "*.py"
